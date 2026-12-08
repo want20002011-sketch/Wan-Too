@@ -1,0 +1,6 @@
+{
+  "name": "فارس العدم: صعود بطل الصفر",
+  "description": "لعبة أكشن ومغامرات ثلاثية الأبعاد مستوحاة من رحلة بطل عديم السحر يكتسب كتاب تعاويذ أسود وسيف مضاد السحر ليصبح إمبراطور المملكة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
